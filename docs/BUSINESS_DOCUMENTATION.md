@@ -220,7 +220,7 @@ CSV export is a reporting extract. The user interface does not provide a CSV or 
 
 ## 12. Notifications and daily routine
 
-The notification panel is generated from records currently loaded in the workspace. It lists every invoice marked Overdue and every unfinished task due today or earlier. Selecting an entry opens its editor. The bell indicator appears when at least one invoice is marked Overdue; due tasks alone do not trigger that indicator.
+The notification panel is generated from records currently loaded in the workspace. It lists invoices marked Overdue and tasks marked To do or In progress that are due today or earlier. The bell indicator appears when the panel has at least one entry. When you mark the last due task as Done, the indicator clears immediately if there are no overdue invoices. Selecting an entry opens its editor.
 
 A suggested daily routine is:
 
